@@ -18,10 +18,12 @@ I hold an MSc in Data Science from Chandigarh University and a Bachelor of Compu
 
 ## Featured projects
 
-- Sales and Inventory Allocation Dashboard: https://github.com/abdalmahmoud-adil-alnoor/sales-inventory-allocation-dashboard
-- Personal Portfolio Website: https://github.com/abdalmahmoud-adil-alnoor/abdalmahmoud-portfolio
-- Facial Emotion Recognition CNN: https://github.com/abdalmahmoud-adil-alnoor/facial-emotion-recognition-cnn
-- School Management System: https://github.com/abdalmahmoud-adil-alnoor/school-management-system
+- [Clinic & Salon Booking System](https://github.com/abdalmahmoud-adil-alnoor/clinic-salon-booking-system) — Full-stack clinic and salon booking system for Saudi businesses, with bilingual Arabic/English UX, appointment workflows, and PostgreSQL-backed data.
+- [AI Data Analyst Platform](https://github.com/abdalmahmoud-adil-alnoor/ai-data-analyst-platform) — AI-powered data analysis platform for uploaded datasets with automated insights, charts, and data quality scoring.
+- [Data Quality Platform](https://github.com/abdalmahmoud-adil-alnoor/data-quality-platform) — Data quality validation platform for CSV, Excel and JSON files with profiling, validation rules, issue tracking and quality scores.
+- [Demand Forecasting & Inventory Platform](https://github.com/abdalmahmoud-adil-alnoor/demand-forecasting-inventory-platform) — Demand forecasting and inventory planning platform with forecasting models, inventory analytics, reorder logic and dashboards.
+- [Saudi Jobs Market Platform](https://github.com/abdalmahmoud-adil-alnoor/saudi-jobs-market-platform) — Saudi jobs market analytics platform covering job demand, skills, salaries, companies and regional hiring trends.
+- [Personal Portfolio Website](https://github.com/abdalmahmoud-adil-alnoor/abdalmahmoud-portfolio) — Personal portfolio website for Abdalmahmoud Adil Alnoor Suliman, Data Analyst and Data Scientist in Riyadh, Saudi Arabia.
 
 More project work includes Power BI Dashboards, FIFA 2022 Tableau Analysis, HootaFPL AI Fantasy Sports Analytics, Breast Cancer Prediction with ANN, Image Quality Enhancement with U-Net CGAN, Stock Price Prediction, Rainfall Prediction, Live Climate Impact Dashboard, Weather Monitoring IoT System, Smart Medication Management, Train Tickets System and Quran Daily Chrome Extension.
 
