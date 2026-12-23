@@ -2,7 +2,9 @@
 
 ## عبدالمحمود عادل النور سليمان
 
-Data Analyst, BI Analyst, Data Scientist and Junior Data Scientist based in Riyadh, Saudi Arabia.
+**Data Analyst · BI Analyst · Data Scientist — Riyadh, Saudi Arabia**
+
+![Portfolio](https://img.shields.io/badge/Portfolio-abdalmahmoud--adil.pages.dev-0A66C2?style=for-the-badge) ![Location](https://img.shields.io/badge/Riyadh-Saudi_Arabia-1B7A43?style=for-the-badge) ![Languages](https://img.shields.io/badge/EN_%7C_AR-Bilingual-6B4FA1?style=for-the-badge)
 
 محلل بيانات وعالم بيانات مقيم في الرياض، السعودية. أعمل على تحليل البيانات وذكاء الأعمال وبناء لوحات المؤشرات ونماذج التعلم الآلي.
 
@@ -10,36 +12,44 @@ I hold an MSc in Data Science from Chandigarh University and a Bachelor of Compu
 
 ## Portfolio and profiles
 
-- Portfolio: https://abdalmahmoud-adil.pages.dev
-- Arabic portfolio: https://abdalmahmoud-adil.pages.dev/?lang=ar
-- LinkedIn: https://www.linkedin.com/in/abdalmahmoud-adil-data
-- GitHub: https://github.com/abdalmahmoud-adil-alnoor
-- Email: abdalmahmoud.me@gmail.com
+- 🌐 Portfolio (EN): https://abdalmahmoud-adil.pages.dev/en/
+- 🌐 المحفظة (AR): https://abdalmahmoud-adil.pages.dev/ar/
+- 🧩 Services: https://abdalmahmoud-adil.pages.dev/en/services/ · https://abdalmahmoud-adil.pages.dev/ar/services/
+- 💼 LinkedIn: https://www.linkedin.com/in/abdalmahmoud-adil-data
+- 🐙 GitHub: https://github.com/abdalmahmoud-adil-alnoor
+- ✉️ Email: abdalmahmoud.me@gmail.com
+
+## Services
+
+- **Data analysis & BI dashboards** — Power BI, Tableau and Excel reporting for sales, inventory, HR and operations.
+- **Data science & machine learning** — forecasting, classification, computer vision and model evaluation in Python.
+- **Data quality & automation** — validation rules, profiling, cleaning pipelines and automated reports.
+- **Web platforms & dashboards** — bilingual (EN/AR) business systems: booking, ordering, inventory, HR and support tools.
+- **ERP & IT support** — Odoo ERP workflows, IT support systems and process digitisation.
 
 ## Featured projects
 
-- [Clinic & Salon Booking System](https://github.com/abdalmahmoud-adil-alnoor/clinic-salon-booking-system) — Full-stack clinic and salon booking system for Saudi businesses, with bilingual Arabic/English UX, appointment workflows, and PostgreSQL-backed data.
-- [AI Data Analyst Platform](https://github.com/abdalmahmoud-adil-alnoor/ai-data-analyst-platform) — AI-powered data analysis platform for uploaded datasets with automated insights, charts, and data quality scoring.
-- [Data Quality Platform](https://github.com/abdalmahmoud-adil-alnoor/data-quality-platform) — Data quality validation platform for CSV, Excel and JSON files with profiling, validation rules, issue tracking and quality scores.
-- [Demand Forecasting & Inventory Platform](https://github.com/abdalmahmoud-adil-alnoor/demand-forecasting-inventory-platform) — Demand forecasting and inventory planning platform with forecasting models, inventory analytics, reorder logic and dashboards.
-- [Saudi Jobs Market Platform](https://github.com/abdalmahmoud-adil-alnoor/saudi-jobs-market-platform) — Saudi jobs market analytics platform covering job demand, skills, salaries, companies and regional hiring trends.
-- [Personal Portfolio Website](https://github.com/abdalmahmoud-adil-alnoor/abdalmahmoud-portfolio) — Personal portfolio website for Abdalmahmoud Adil Alnoor Suliman, Data Analyst and Data Scientist in Riyadh, Saudi Arabia.
+| Project | Repository | Portfolio page |
+|---|---|---|
+| Clinic & Salon Booking System | [GitHub](https://github.com/abdalmahmoud-adil-alnoor/clinic-salon-booking-system) | [Case study](https://abdalmahmoud-adil.pages.dev/en/projects/clinic-salon-booking-system/) |
+| AI Data Analyst Platform | [GitHub](https://github.com/abdalmahmoud-adil-alnoor/ai-data-analyst-platform) | [Case study](https://abdalmahmoud-adil.pages.dev/en/projects/ai-data-analyst-platform/) |
+| Data Quality Platform | [GitHub](https://github.com/abdalmahmoud-adil-alnoor/data-quality-platform) | [Case study](https://abdalmahmoud-adil.pages.dev/en/projects/data-quality-platform/) |
+| Demand Forecasting & Inventory Platform | [GitHub](https://github.com/abdalmahmoud-adil-alnoor/demand-forecasting-inventory-platform) | [Case study](https://abdalmahmoud-adil.pages.dev/en/projects/demand-forecasting-inventory-platform/) |
+| Saudi Jobs Market Platform | [GitHub](https://github.com/abdalmahmoud-adil-alnoor/saudi-jobs-market-platform) | [Case study](https://abdalmahmoud-adil.pages.dev/en/projects/saudi-jobs-market-platform/) |
+| Personal Portfolio Website | [GitHub](https://github.com/abdalmahmoud-adil-alnoor/abdalmahmoud-portfolio) | [Live site](https://abdalmahmoud-adil.pages.dev/en/) |
 
-More project work includes Power BI Dashboards, FIFA 2022 Tableau Analysis, HootaFPL AI Fantasy Sports Analytics, Breast Cancer Prediction with ANN, Image Quality Enhancement with U-Net CGAN, Stock Price Prediction, Rainfall Prediction, Live Climate Impact Dashboard, Weather Monitoring IoT System, Smart Medication Management, Train Tickets System and Quran Daily Chrome Extension.
+More project work includes Power BI Dashboards, FIFA 2022 Tableau Analysis, HootaFPL AI Fantasy Sports Analytics, Breast Cancer Prediction with ANN, Image Quality Enhancement with U-Net CGAN, Stock Price Prediction, Rainfall Prediction, Live Climate Impact Dashboard, Weather Monitoring IoT System, Smart Medication Management, Train Tickets System and Quran Daily Chrome Extension — each repository links to its portfolio case-study page.
 
 ## Skills
 
-Python, SQL, R, Power BI, DAX, Tableau, Excel, MySQL, MongoDB, pandas, NumPy, scikit-learn, machine learning, deep learning, CNN, Generative AI, data visualization, business intelligence, reporting, data quality, Odoo ERP, inventory allocation, demand planning, sales analysis and operations analysis.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square) ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+
+Python, SQL, R, Power BI, DAX, Tableau, Excel, MySQL, MongoDB, pandas, NumPy, scikit-learn, machine learning, deep learning, CNN, Generative AI, data visualization, business intelligence, reporting, data quality, Odoo ERP and IT support.
 
 ## Research
 
-Published and accepted research in smart retail computer vision, breast cancer prediction, image quality enhancement and renewable energy forecasting, including IEEE ICTBIG 2025.
+Published and accepted research in smart retail computer vision, breast cancer prediction, image quality enhancement and related applied data-science topics.
 
 ## Keywords
 
-Abdalmahmoud Adil Alnoor Suliman, Abdalmahmoud Adil, عبدالمحمود عادل النور سليمان, عبدالمحمود عادل, Data Analyst Riyadh, Data Scientist Riyadh, Junior Data Scientist, Junior Data Analyst, BI Analyst Saudi Arabia, Power BI Developer Riyadh, محلل بيانات الرياض, عالم بيانات الرياض, محلل بيانات السعودية, ذكاء الأعمال.
-
-
-## Portfolio
-
-Portfolio: [Abdalmahmoud Adil Alnoor Suliman, Data Analyst in Riyadh](https://abdalmahmoud-adil.pages.dev/en/) · [Arabic portfolio](https://abdalmahmoud-adil.pages.dev/ar/) · [Services](https://abdalmahmoud-adil.pages.dev/en/services/)
+Abdalmahmoud Adil Alnoor Suliman, Abdalmahmoud Adil, عبدالمحمود عادل النور سليمان, عبدالمحمود عادل, Data Analyst Riyadh, Data Scientist Saudi Arabia, Power BI, Tableau, Python, machine learning.
