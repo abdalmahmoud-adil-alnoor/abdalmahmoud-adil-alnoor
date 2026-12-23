@@ -38,3 +38,8 @@ Published and accepted research in smart retail computer vision, breast cancer p
 ## Keywords
 
 Abdalmahmoud Adil Alnoor Suliman, Abdalmahmoud Adil, عبدالمحمود عادل النور سليمان, عبدالمحمود عادل, Data Analyst Riyadh, Data Scientist Riyadh, Junior Data Scientist, Junior Data Analyst, BI Analyst Saudi Arabia, Power BI Developer Riyadh, محلل بيانات الرياض, عالم بيانات الرياض, محلل بيانات السعودية, ذكاء الأعمال.
+
+
+## Portfolio
+
+Portfolio: [Abdalmahmoud Adil Alnoor Suliman, Data Analyst in Riyadh](https://abdalmahmoud-adil.pages.dev/en/) · [Arabic portfolio](https://abdalmahmoud-adil.pages.dev/ar/) · [Services](https://abdalmahmoud-adil.pages.dev/en/services/)
