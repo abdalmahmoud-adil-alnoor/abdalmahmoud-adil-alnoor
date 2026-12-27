@@ -1,8 +1,8 @@
-# Abdalmahmoud Adil Alnoor Suliman
+# Abdalmahmoud Adil Alnoor
 
-## عبدالمحمود عادل النور سليمان
+## عبدالمحمود عادل النور
 
-**Data Analyst · BI Analyst · Data Scientist — Riyadh, Saudi Arabia**
+**Data Analyst · BI Analyst · Data Scientist, Riyadh, Saudi Arabia**
 
 ![Portfolio](https://img.shields.io/badge/Portfolio-abdalmahmoud--adil.pages.dev-0A66C2?style=for-the-badge) ![Location](https://img.shields.io/badge/Riyadh-Saudi_Arabia-1B7A43?style=for-the-badge) ![Languages](https://img.shields.io/badge/EN_%7C_AR-Bilingual-6B4FA1?style=for-the-badge)
 
@@ -14,31 +14,34 @@ I hold an MSc in Data Science from Chandigarh University and a Bachelor of Compu
 
 - 🌐 Portfolio (EN): https://abdalmahmoud-adil.pages.dev/en/
 - 🌐 المحفظة (AR): https://abdalmahmoud-adil.pages.dev/ar/
-- 🧩 Services: https://abdalmahmoud-adil.pages.dev/en/services/ · https://abdalmahmoud-adil.pages.dev/ar/services/
+- 📝 Articles: https://abdalmahmoud-adil.pages.dev/en/articles/
+- 🎓 Certificates and research: https://abdalmahmoud-adil.pages.dev/en/credentials/
 - 💼 LinkedIn: https://www.linkedin.com/in/abdalmahmoud-adil-data
 - 🐙 GitHub: https://github.com/abdalmahmoud-adil-alnoor
 - ✉️ Email: abdalmahmoud.me@gmail.com
 
-## Services
+## Focus areas
 
-- **Data analysis & BI dashboards** — Power BI, Tableau and Excel reporting for sales, inventory, HR and operations.
-- **Data science & machine learning** — forecasting, classification, computer vision and model evaluation in Python.
-- **Data quality & automation** — validation rules, profiling, cleaning pipelines and automated reports.
-- **Web platforms & dashboards** — bilingual (EN/AR) business systems: booking, ordering, inventory, HR and support tools.
-- **ERP & IT support** — Odoo ERP workflows, IT support systems and process digitisation.
+- **Data analysis & BI dashboards**, Power BI, Tableau and Excel reporting for sales, inventory, HR and operations.
+- **Data science & machine learning**, forecasting, classification, computer vision and model evaluation in Python.
+- **Data quality & automation**, validation rules, profiling, cleaning pipelines and automated reports.
+- **Web platforms & dashboards**, bilingual (EN/AR) business systems: booking, ordering, inventory, HR and support tools.
+- **ERP & IT support**, Odoo ERP workflows, IT support systems and process digitisation.
 
 ## Featured projects
 
-| Project | Repository | Portfolio page |
+| Project | Repository | Portfolio case study |
 |---|---|---|
-| Clinic & Salon Booking System | [GitHub](https://github.com/abdalmahmoud-adil-alnoor/clinic-salon-booking-system) | [Case study](https://abdalmahmoud-adil.pages.dev/en/projects/clinic-salon-booking-system/) |
-| AI Data Analyst Platform | [GitHub](https://github.com/abdalmahmoud-adil-alnoor/ai-data-analyst-platform) | [Case study](https://abdalmahmoud-adil.pages.dev/en/projects/ai-data-analyst-platform/) |
-| Data Quality Platform | [GitHub](https://github.com/abdalmahmoud-adil-alnoor/data-quality-platform) | [Case study](https://abdalmahmoud-adil.pages.dev/en/projects/data-quality-platform/) |
-| Demand Forecasting & Inventory Platform | [GitHub](https://github.com/abdalmahmoud-adil-alnoor/demand-forecasting-inventory-platform) | [Case study](https://abdalmahmoud-adil.pages.dev/en/projects/demand-forecasting-inventory-platform/) |
-| Saudi Jobs Market Platform | [GitHub](https://github.com/abdalmahmoud-adil-alnoor/saudi-jobs-market-platform) | [Case study](https://abdalmahmoud-adil.pages.dev/en/projects/saudi-jobs-market-platform/) |
-| Personal Portfolio Website | [GitHub](https://github.com/abdalmahmoud-adil-alnoor/abdalmahmoud-portfolio) | [Live site](https://abdalmahmoud-adil.pages.dev/en/) |
+| Power BI Dashboards | [GitHub](https://github.com/abdalmahmoud-adil-alnoor/power-bi-dashboards) | [English](https://abdalmahmoud-adil.pages.dev/en/projects/power-bi-dashboards/) · [Arabic](https://abdalmahmoud-adil.pages.dev/ar/projects/power-bi-dashboards/) |
+| Sales and Inventory Allocation Dashboard | [GitHub](https://github.com/abdalmahmoud-adil-alnoor/sales-inventory-allocation-dashboard) | [English](https://abdalmahmoud-adil.pages.dev/en/projects/sales-inventory-allocation-dashboard/) · [Arabic](https://abdalmahmoud-adil.pages.dev/ar/projects/sales-inventory-allocation-dashboard/) |
+| Data Quality Platform | [GitHub](https://github.com/abdalmahmoud-adil-alnoor/data-quality-platform) | [English](https://abdalmahmoud-adil.pages.dev/en/projects/data-quality-platform/) · [Arabic](https://abdalmahmoud-adil.pages.dev/ar/projects/data-quality-platform/) |
+| AI Data Analyst Platform | [GitHub](https://github.com/abdalmahmoud-adil-alnoor/ai-data-analyst-platform) | [English](https://abdalmahmoud-adil.pages.dev/en/projects/ai-data-analyst-platform/) · [Arabic](https://abdalmahmoud-adil.pages.dev/ar/projects/ai-data-analyst-platform/) |
+| Saudi Jobs Market Analytics | [GitHub](https://github.com/abdalmahmoud-adil-alnoor/saudi-jobs-market-platform) | [English](https://abdalmahmoud-adil.pages.dev/en/projects/saudi-jobs-market-platform/) · [Arabic](https://abdalmahmoud-adil.pages.dev/ar/projects/saudi-jobs-market-platform/) |
+| Demand Forecasting and Inventory Platform | [GitHub](https://github.com/abdalmahmoud-adil-alnoor/demand-forecasting-inventory-platform) | [English](https://abdalmahmoud-adil.pages.dev/en/projects/demand-forecasting-inventory-platform/) · [Arabic](https://abdalmahmoud-adil.pages.dev/ar/projects/demand-forecasting-inventory-platform/) |
 
-More project work includes Power BI Dashboards, FIFA 2022 Tableau Analysis, HootaFPL AI Fantasy Sports Analytics, Breast Cancer Prediction with ANN, Image Quality Enhancement with U-Net CGAN, Stock Price Prediction, Rainfall Prediction, Live Climate Impact Dashboard, Weather Monitoring IoT System, Smart Medication Management, Train Tickets System and Quran Daily Chrome Extension — each repository links to its portfolio case-study page.
+**Live portfolio:** [English](https://abdalmahmoud-adil.pages.dev/en/) · [Arabic](https://abdalmahmoud-adil.pages.dev/ar/)
+
+More project work includes Clinic & Salon Booking System, FIFA 2022 Tableau Analysis, HootaFPL AI Fantasy Sports Analytics, Breast Cancer Prediction with ANN, Image Quality Enhancement with U-Net CGAN, Stock Price Prediction, Rainfall Prediction, Live Climate Impact Dashboard, Weather Monitoring IoT System, Smart Medication Management, Train Tickets System and Quran Daily Chrome Extension. Each repository links to its portfolio case study page.
 
 ## Skills
 
@@ -48,8 +51,10 @@ Python, SQL, R, Power BI, DAX, Tableau, Excel, MySQL, MongoDB, pandas, NumPy, sc
 
 ## Research
 
-Published and accepted research in smart retail computer vision, breast cancer prediction, image quality enhancement and related applied data-science topics.
+Published and accepted research in smart retail computer vision, breast cancer prediction, image quality enhancement and related applied data science topics. Certificates and research: https://abdalmahmoud-adil.pages.dev/en/credentials/
 
 ## Keywords
 
 Abdalmahmoud Adil Alnoor Suliman, Abdalmahmoud Adil, عبدالمحمود عادل النور سليمان, عبدالمحمود عادل, Data Analyst Riyadh, Data Scientist Saudi Arabia, Power BI, Tableau, Python, machine learning.
+
+© Abdalmahmoud Adil Alnoor Suliman
